@@ -15,7 +15,7 @@ Engineering: SDLC, Python, C++
 
 Research/ML: Deep Learning, LLM, NLP, Log
 
-Hackathons:
+### Hackathons:
 + Hack The North 2025, 2026
 + Hack The 6ix 2023, 2025, 2026
 + Hack The Valley 2025, 2026
