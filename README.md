@@ -20,7 +20,7 @@ Research/ML: Deep Learning, LLM, NLP, Log
 + Hack The 6ix 2023, 2025, 2026
 + Hack The Valley 2025, 2026
 + Soon Hackathon Summer 2026, Fall 2026
-+ UofT Hack 2025, 2026, 2027
++ UofT Hack 2026, 2027
 + SpurHack 2025
 
 
